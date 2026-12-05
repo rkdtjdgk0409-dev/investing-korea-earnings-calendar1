@@ -3690,5 +3690,44 @@
     "source": "TradingView Korea Scanner",
     "marketCap": 113776617966,
     "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-05-055490",
+    "title": "테이팩스 실적",
+    "company": "테이팩스",
+    "ticker": "055490",
+    "start": "2027-03-05",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-055490/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 89462482967,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-05-100590",
+    "title": "머큐리 실적",
+    "company": "머큐리",
+    "ticker": "100590",
+    "start": "2027-03-05",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-100590/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 83437483549,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-05-172670",
+    "title": "에이엘티 실적",
+    "company": "에이엘티",
+    "ticker": "172670",
+    "start": "2027-03-05",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-172670/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 69453970947,
+    "releaseSession": "미정"
   }
 ]
