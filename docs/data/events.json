@@ -22,7 +22,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009420/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3173741102219,
+    "marketCap": 3270222831726,
     "releaseSession": "미정"
   },
   {
@@ -35,7 +35,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-098460/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1654958419800,
+    "marketCap": 1589415512085,
     "releaseSession": "미정"
   },
   {
@@ -48,7 +48,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-033780/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 17699682632446,
+    "marketCap": 17647777404785,
     "releaseSession": "미정"
   },
   {
@@ -61,7 +61,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-042700/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 16039641763306,
+    "marketCap": 15887876968384,
     "releaseSession": "미정"
   },
   {
@@ -74,7 +74,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-373220/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 72657000000000,
+    "marketCap": 70668000000000,
     "releaseSession": "미정"
   },
   {
@@ -87,7 +87,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-012330/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 29865439670563,
+    "marketCap": 29821967414856,
     "releaseSession": "미정"
   },
   {
@@ -100,7 +100,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005490/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 19258596145630,
+    "marketCap": 19739136932373,
     "releaseSession": "장전"
   },
   {
@@ -113,7 +113,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-307950/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 10338514270782,
+    "marketCap": 10228821811676,
     "releaseSession": "미정"
   },
   {
@@ -126,7 +126,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-012750/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3583885215759,
+    "marketCap": 3712364119720,
     "releaseSession": "미정"
   },
   {
@@ -139,33 +139,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-294870/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1542532965851,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-01-22-008770",
-    "title": "호텔신라 실적",
-    "company": "호텔신라",
-    "ticker": "008770",
-    "start": "2027-01-22",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-008770/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 1333612109464,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-01-22-008775",
-    "title": "호텔신라1우선주 실적",
-    "company": "호텔신라1우선주",
-    "ticker": "008775",
-    "start": "2027-01-22",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-008775/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 1333612109464,
+    "marketCap": 1619022203827,
     "releaseSession": "미정"
   },
   {
@@ -178,7 +152,33 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011210/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1330742740059,
+    "marketCap": 1349335951996,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-01-22-008770",
+    "title": "호텔신라 실적",
+    "company": "호텔신라",
+    "ticker": "008770",
+    "start": "2027-01-22",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-008770/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 1339142054021,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-01-22-008775",
+    "title": "호텔신라1우선주 실적",
+    "company": "호텔신라1우선주",
+    "ticker": "008775",
+    "start": "2027-01-22",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-008775/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 1339142054021,
     "releaseSession": "미정"
   },
   {
@@ -191,7 +191,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-001120/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1212118335724,
+    "marketCap": 1264271795273,
     "releaseSession": "미정"
   },
   {
@@ -204,7 +204,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-001250/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 225624375038,
+    "marketCap": 229336659088,
     "releaseSession": "미정"
   },
   {
@@ -230,7 +230,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009150/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 71142452536583,
+    "marketCap": 70683461934090,
     "releaseSession": "장전"
   },
   {
@@ -243,7 +243,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009155/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 71142452536583,
+    "marketCap": 70683461934090,
     "releaseSession": "장전"
   },
   {
@@ -269,7 +269,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000270/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 37452259265137,
+    "marketCap": 38255627441406,
     "releaseSession": "미정"
   },
   {
@@ -282,7 +282,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-003670/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 15876894893646,
+    "marketCap": 15343217754364,
     "releaseSession": "장전"
   },
   {
@@ -295,7 +295,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000720/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8896922321928,
+    "marketCap": 9042897715044,
     "releaseSession": "미정"
   },
   {
@@ -308,7 +308,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000725/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8896922321928,
+    "marketCap": 9042897715044,
     "releaseSession": "미정"
   },
   {
@@ -321,7 +321,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011070/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 7335191230774,
+    "marketCap": 7358853137970,
     "releaseSession": "미정"
   },
   {
@@ -334,7 +334,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-034220/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3360000000000,
+    "marketCap": 3395000000000,
     "releaseSession": "미정"
   },
   {
@@ -347,7 +347,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000660/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 883580818237305,
+    "marketCap": 870182545654297,
     "releaseSession": "장전"
   },
   {
@@ -360,7 +360,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005380/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 62358995393276,
+    "marketCap": 61916378607154,
     "releaseSession": "장후"
   },
   {
@@ -373,7 +373,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005385/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 62358995393276,
+    "marketCap": 61916378607154,
     "releaseSession": "장후"
   },
   {
@@ -386,7 +386,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005387/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 62358995393276,
+    "marketCap": 61916378607154,
     "releaseSession": "장후"
   },
   {
@@ -399,7 +399,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005389/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 62358995393276,
+    "marketCap": 61916378607154,
     "releaseSession": "장후"
   },
   {
@@ -412,7 +412,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-006400/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 35119009249318,
+    "marketCap": 34380200606954,
     "releaseSession": "미정"
   },
   {
@@ -425,7 +425,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-006405/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 35119009249318,
+    "marketCap": 34380200606954,
     "releaseSession": "미정"
   },
   {
@@ -438,7 +438,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-066570/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 25780918507385,
+    "marketCap": 25372822969055,
     "releaseSession": "장후"
   },
   {
@@ -451,7 +451,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-066575/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 25780918507385,
+    "marketCap": 25372822969055,
     "releaseSession": "장후"
   },
   {
@@ -464,7 +464,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-035420/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 24543642367554,
+    "marketCap": 24407456929016,
     "releaseSession": "미정"
   },
   {
@@ -477,7 +477,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-010120/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 23151415882874,
+    "marketCap": 22749946243286,
     "releaseSession": "미정"
   },
   {
@@ -490,7 +490,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-018260/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 18409345031738,
+    "marketCap": 20265749572754,
     "releaseSession": "장전"
   },
   {
@@ -503,7 +503,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-086280/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 15337500000000,
+    "marketCap": 15487500000000,
     "releaseSession": "미정"
   },
   {
@@ -516,7 +516,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-028050/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 12975200000000,
+    "marketCap": 13210400000000,
     "releaseSession": "미정"
   },
   {
@@ -529,7 +529,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-010950/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 11460147625494,
+    "marketCap": 11583988690710,
     "releaseSession": "미정"
   },
   {
@@ -542,7 +542,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-010955/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 11460147625494,
+    "marketCap": 11583988690710,
     "releaseSession": "미정"
   },
   {
@@ -555,7 +555,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-047050/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8709713363647,
+    "marketCap": 9067646789551,
     "releaseSession": "미정"
   },
   {
@@ -568,7 +568,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-047040/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 4662588266602,
+    "marketCap": 4686957194824,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-01-28-004020",
+    "title": "현대제철 실적",
+    "company": "현대제철",
+    "ticker": "004020",
+    "start": "2027-01-28",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-004020/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 3703012316132,
     "releaseSession": "미정"
   },
   {
@@ -582,19 +595,6 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 3674105105591,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-01-28-004020",
-    "title": "현대제철 실적",
-    "company": "현대제철",
-    "ticker": "004020",
-    "start": "2027-01-28",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-004020/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 3532002866364,
     "releaseSession": "미정"
   },
   {
@@ -620,7 +620,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-383310/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 431228809357,
+    "marketCap": 428088793755,
     "releaseSession": "미정"
   },
   {
@@ -633,7 +633,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-108320/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 378144960880,
+    "marketCap": 380584605789,
     "releaseSession": "미정"
   },
   {
@@ -659,7 +659,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-161390/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 6819171363831,
+    "marketCap": 7075347747803,
     "releaseSession": "미정"
   },
   {
@@ -672,7 +672,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-353200/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 4162381048079,
+    "marketCap": 4082475756712,
     "releaseSession": "미정"
   },
   {
@@ -685,7 +685,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-439260/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1430231806183,
+    "marketCap": 1441658425140,
     "releaseSession": "미정"
   },
   {
@@ -698,7 +698,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-136540/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 145176430092,
+    "marketCap": 185786740379,
     "releaseSession": "미정"
   },
   {
@@ -711,7 +711,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-216050/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 62383719006,
+    "marketCap": 64440325127,
     "releaseSession": "미정"
   },
   {
@@ -724,7 +724,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-318060/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 100077729893,
+    "marketCap": 99406067276,
     "releaseSession": "미정"
   },
   {
@@ -737,7 +737,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-286940/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 260092051029,
+    "marketCap": 288627864628,
     "releaseSession": "미정"
   },
   {
@@ -750,7 +750,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-028260/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 44802500536919,
+    "marketCap": 45968995781660,
     "releaseSession": "미정"
   },
   {
@@ -815,7 +815,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-298050/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 776095398760,
+    "marketCap": 808711958408,
     "releaseSession": "미정"
   },
   {
@@ -828,7 +828,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-018250/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 258475745888,
+    "marketCap": 260491151314,
     "releaseSession": "미정"
   },
   {
@@ -841,7 +841,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005930/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1209487875439453,
+    "marketCap": 1188920655883789,
     "releaseSession": "장전"
   },
   {
@@ -854,7 +854,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005935/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1209487875439453,
+    "marketCap": 1188920655883789,
     "releaseSession": "장전"
   },
   {
@@ -867,7 +867,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-064350/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 7563561101532,
+    "marketCap": 7596303790283,
     "releaseSession": "미정"
   },
   {
@@ -880,7 +880,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-032640/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 6176459448242,
+    "marketCap": 6599676818848,
     "releaseSession": "미정"
   },
   {
@@ -893,7 +893,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-361610/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 910290442429,
+    "marketCap": 929919346848,
     "releaseSession": "미정"
   },
   {
@@ -906,7 +906,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-058430/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 228000000000,
+    "marketCap": 238800000000,
     "releaseSession": "미정"
   },
   {
@@ -932,7 +932,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-139130/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2536924213867,
+    "marketCap": 2544773608093,
     "releaseSession": "미정"
   },
   {
@@ -945,7 +945,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-375500/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1871492811871,
+    "marketCap": 1960801113796,
     "releaseSession": "미정"
   },
   {
@@ -958,7 +958,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-073240/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1409011695099,
+    "marketCap": 1442046627808,
     "releaseSession": "미정"
   },
   {
@@ -971,7 +971,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-285130/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 737725470066,
+    "marketCap": 783785585403,
     "releaseSession": "미정"
   },
   {
@@ -984,7 +984,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-456040/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 474482265472,
+    "marketCap": 475377515030,
     "releaseSession": "미정"
   },
   {
@@ -997,7 +997,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-078340/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 299015369654,
+    "marketCap": 301170435381,
     "releaseSession": "미정"
   },
   {
@@ -1010,7 +1010,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-051500/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 239212454796,
+    "marketCap": 239806034088,
     "releaseSession": "미정"
   },
   {
@@ -1023,7 +1023,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-060980/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 233889624023,
+    "marketCap": 238538806152,
     "releaseSession": "미정"
   },
   {
@@ -1036,7 +1036,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-035510/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 187996471224,
+    "marketCap": 200852018681,
     "releaseSession": "미정"
   },
   {
@@ -1049,7 +1049,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-010130/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 18251942949295,
+    "marketCap": 20474805274963,
     "releaseSession": "미정"
   },
   {
@@ -1062,7 +1062,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005300/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1021982226789,
+    "marketCap": 1046234695017,
     "releaseSession": "미정"
   },
   {
@@ -1075,7 +1075,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005305/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1021982226789,
+    "marketCap": 1046234695017,
     "releaseSession": "미정"
   },
   {
@@ -1088,7 +1088,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-003850/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 746807546082,
+    "marketCap": 773841303406,
     "releaseSession": "미정"
   },
   {
@@ -1101,7 +1101,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-053210/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 181379580326,
+    "marketCap": 182089018059,
     "releaseSession": "미정"
   },
   {
@@ -1127,7 +1127,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-051910/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 16383933719635,
+    "marketCap": 16685494898796,
     "releaseSession": "장전"
   },
   {
@@ -1140,7 +1140,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-051915/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 16383933719635,
+    "marketCap": 16685494898796,
     "releaseSession": "장전"
   },
   {
@@ -1153,7 +1153,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-096770/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 15845417638397,
+    "marketCap": 16144763770866,
     "releaseSession": "미정"
   },
   {
@@ -1166,7 +1166,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-096775/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 15845417638397,
+    "marketCap": 16144763770866,
     "releaseSession": "미정"
   },
   {
@@ -1179,7 +1179,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-267250/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 9066759121704,
+    "marketCap": 10133852362061,
     "releaseSession": "미정"
   },
   {
@@ -1192,20 +1192,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-377300/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 4533639915466,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-09-010060",
-    "title": "오씨아이홀딩스 실적",
-    "company": "오씨아이홀딩스",
-    "ticker": "010060",
-    "start": "2027-02-09",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-010060/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 3603555960274,
+    "marketCap": 4628372689819,
     "releaseSession": "미정"
   },
   {
@@ -1218,8 +1205,21 @@
     "url": "https://kr.tradingview.com/symbols/KRX-018880/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3570896733398,
+    "marketCap": 3601680325928,
     "releaseSession": "장전"
+  },
+  {
+    "id": "2027-02-09-010060",
+    "title": "오씨아이홀딩스 실적",
+    "company": "오씨아이홀딩스",
+    "ticker": "010060",
+    "start": "2027-02-09",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-010060/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 3323094871712,
+    "releaseSession": "미정"
   },
   {
     "id": "2027-02-09-011790",
@@ -1231,7 +1231,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011790/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3237960157394,
+    "marketCap": 3210481004715,
     "releaseSession": "미정"
   },
   {
@@ -1244,7 +1244,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011780/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2113535759926,
+    "marketCap": 2169545383215,
     "releaseSession": "미정"
   },
   {
@@ -1257,7 +1257,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011785/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2113535759926,
+    "marketCap": 2169545383215,
     "releaseSession": "미정"
   },
   {
@@ -1270,7 +1270,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-018670/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1896193714619,
+    "marketCap": 1954746014595,
     "releaseSession": "미정"
   },
   {
@@ -1283,7 +1283,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-007070/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1746520988464,
+    "marketCap": 1796660346985,
     "releaseSession": "미정"
   },
   {
@@ -1296,7 +1296,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-079160/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 897458827209,
+    "marketCap": 930575389099,
     "releaseSession": "미정"
   },
   {
@@ -1309,7 +1309,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-214320/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 682000000000,
+    "marketCap": 687200000000,
     "releaseSession": "미정"
   },
   {
@@ -1322,7 +1322,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005090/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 454548479462,
+    "marketCap": 469676083374,
     "releaseSession": "미정"
   },
   {
@@ -1335,7 +1335,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-039130/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 438299495745,
+    "marketCap": 446769051218,
     "releaseSession": "미정"
   },
   {
@@ -1348,7 +1348,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-020000/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 315435204792,
+    "marketCap": 319284210777,
     "releaseSession": "미정"
   },
   {
@@ -1361,7 +1361,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-013890/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 137573218822,
+    "marketCap": 138005159855,
     "releaseSession": "미정"
   },
   {
@@ -1387,7 +1387,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-329180/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 26607671150208,
+    "marketCap": 26450229309082,
     "releaseSession": "미정"
   },
   {
@@ -1400,7 +1400,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-316140/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 23205269805908,
+    "marketCap": 23499939898682,
     "releaseSession": "미정"
   },
   {
@@ -1413,20 +1413,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009540/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 17148297805785,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-10-024110",
-    "title": "중소기업은행 실적",
-    "company": "중소기업은행",
-    "ticker": "024110",
-    "start": "2027-02-10",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-024110/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 15047426795654,
+    "marketCap": 17820086791992,
     "releaseSession": "미정"
   },
   {
@@ -1439,8 +1426,21 @@
     "url": "https://kr.tradingview.com/symbols/KRX-017670/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 14817715438843,
+    "marketCap": 15218764717102,
     "releaseSession": "장전"
+  },
+  {
+    "id": "2027-02-10-024110",
+    "title": "중소기업은행 실적",
+    "company": "중소기업은행",
+    "ticker": "024110",
+    "start": "2027-02-10",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-024110/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 15214886235352,
+    "releaseSession": "미정"
   },
   {
     "id": "2027-02-10-323410",
@@ -1452,7 +1452,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-323410/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 10794720561218,
+    "marketCap": 10866208776855,
     "releaseSession": "장전"
   },
   {
@@ -1465,7 +1465,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-443060/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8367993623352,
+    "marketCap": 8635912309265,
     "releaseSession": "미정"
   },
   {
@@ -1478,7 +1478,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-326030/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 7071686265564,
+    "marketCap": 7157830838013,
     "releaseSession": "미정"
   },
   {
@@ -1491,7 +1491,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-128940/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 6007766452789,
+    "marketCap": 6058146045685,
     "releaseSession": "미정"
   },
   {
@@ -1504,7 +1504,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-039490/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5638593091965,
+    "marketCap": 5676606079102,
     "releaseSession": "미정"
   },
   {
@@ -1517,7 +1517,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-138930/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3937457916260,
+    "marketCap": 4007120633240,
     "releaseSession": "미정"
   },
   {
@@ -1530,7 +1530,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-302440/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2957812245178,
+    "marketCap": 3051960115051,
     "releaseSession": "미정"
   },
   {
@@ -1569,7 +1569,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-251270/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2369926272202,
+    "marketCap": 2416319608688,
     "releaseSession": "미정"
   },
   {
@@ -1595,7 +1595,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011170/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1857462895393,
+    "marketCap": 1918605260849,
     "releaseSession": "미정"
   },
   {
@@ -1608,7 +1608,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-103140/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1417611009979,
+    "marketCap": 1458582426453,
     "releaseSession": "미정"
   },
   {
@@ -1621,7 +1621,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-214370/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1341503041649,
+    "marketCap": 1302406413841,
     "releaseSession": "미정"
   },
   {
@@ -1634,20 +1634,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-229640/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1232815951538,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-10-322000",
-    "title": "에이치디현대에너지솔루션 실적",
-    "company": "에이치디현대에너지솔루션",
-    "ticker": "322000",
-    "start": "2027-02-10",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-322000/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 951999983788,
+    "marketCap": 1228266815186,
     "releaseSession": "미정"
   },
   {
@@ -1660,7 +1647,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-012630/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 942506958580,
+    "marketCap": 1069249948120,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-10-322000",
+    "title": "에이치디현대에너지솔루션 실적",
+    "company": "에이치디현대에너지솔루션",
+    "ticker": "322000",
+    "start": "2027-02-10",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-322000/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 931839984131,
     "releaseSession": "미정"
   },
   {
@@ -1673,7 +1673,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-004000/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 781928978920,
+    "marketCap": 801031478405,
     "releaseSession": "미정"
   },
   {
@@ -1686,7 +1686,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-453340/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 649785958099,
+    "marketCap": 651402341080,
     "releaseSession": "미정"
   },
   {
@@ -1699,7 +1699,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-383800/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 542498395940,
+    "marketCap": 570836326566,
     "releaseSession": "미정"
   },
   {
@@ -1712,7 +1712,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009240/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 494689617157,
+    "marketCap": 500499730110,
     "releaseSession": "미정"
   },
   {
@@ -1725,7 +1725,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-112040/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 489325771332,
+    "marketCap": 485951110840,
     "releaseSession": "미정"
   },
   {
@@ -1738,7 +1738,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-336370/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 460974247074,
+    "marketCap": 460906625385,
     "releaseSession": "미정"
   },
   {
@@ -1751,7 +1751,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-178920/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 425811662674,
+    "marketCap": 427867305183,
     "releaseSession": "미정"
   },
   {
@@ -1764,7 +1764,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-069260/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 403661658936,
+    "marketCap": 406347620544,
     "releaseSession": "미정"
   },
   {
@@ -1777,7 +1777,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-010780/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 392308125305,
+    "marketCap": 403726048355,
     "releaseSession": "미정"
   },
   {
@@ -1803,7 +1803,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-069080/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 307733329391,
+    "marketCap": 310785230179,
     "releaseSession": "미정"
   },
   {
@@ -1816,7 +1816,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-007690/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 246427847099,
+    "marketCap": 248574431133,
     "releaseSession": "미정"
   },
   {
@@ -1829,7 +1829,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-089600/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 146885386944,
+    "marketCap": 149671528578,
     "releaseSession": "미정"
   },
   {
@@ -1868,7 +1868,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-055550/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 39359263989258,
+    "marketCap": 40081452319336,
     "releaseSession": "장후"
   },
   {
@@ -1881,7 +1881,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-003550/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 14089333748603,
+    "marketCap": 15092657614326,
     "releaseSession": "장전"
   },
   {
@@ -1894,7 +1894,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-003555/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 14089333748603,
+    "marketCap": 15092657614326,
     "releaseSession": "장전"
   },
   {
@@ -1907,7 +1907,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-030200/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 10692566011047,
+    "marketCap": 10825168295288,
     "releaseSession": "장전"
   },
   {
@@ -1920,7 +1920,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-047810/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 10634533986664,
+    "marketCap": 10546806391907,
     "releaseSession": "미정"
   },
   {
@@ -1933,7 +1933,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-247540/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 9592466899109,
+    "marketCap": 9377147776794,
     "releaseSession": "미정"
   },
   {
@@ -1946,7 +1946,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-086520/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 9406815032959,
+    "marketCap": 9312746882629,
     "releaseSession": "미정"
   },
   {
@@ -1959,7 +1959,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-090430/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8638736479330,
+    "marketCap": 8739635422897,
     "releaseSession": "미정"
   },
   {
@@ -1972,7 +1972,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-090435/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8638736479330,
+    "marketCap": 8739635422897,
     "releaseSession": "미정"
   },
   {
@@ -1985,7 +1985,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-259960/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 8282152277374,
+    "marketCap": 8367579325104,
     "releaseSession": "장전"
   },
   {
@@ -2011,7 +2011,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-029780/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 4503191259766,
+    "marketCap": 4583224279785,
     "releaseSession": "미정"
   },
   {
@@ -2028,6 +2028,19 @@
     "releaseSession": "미정"
   },
   {
+    "id": "2027-02-11-001440",
+    "title": "대한전선 실적",
+    "company": "대한전선",
+    "ticker": "001440",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-001440/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 3938103796387,
+    "releaseSession": "미정"
+  },
+  {
     "id": "2027-02-11-267270",
     "title": "에이치디현대건설기계 실적",
     "company": "에이치디현대건설기계",
@@ -2041,29 +2054,16 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-02-11-001440",
-    "title": "대한전선 실적",
-    "company": "대한전선",
-    "ticker": "001440",
+    "id": "2027-02-11-002380",
+    "title": "주식회사케이씨씨 실적",
+    "company": "주식회사케이씨씨",
+    "ticker": "002380",
     "start": "2027-02-11",
     "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-001440/",
+    "url": "https://kr.tradingview.com/symbols/KRX-002380/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3891663893127,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-11-035250",
-    "title": "강원랜드 실적",
-    "company": "강원랜드",
-    "ticker": "035250",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-035250/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 2663391559296,
+    "marketCap": 2852480779648,
     "releaseSession": "미정"
   },
   {
@@ -2076,20 +2076,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-006360/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2640044813538,
+    "marketCap": 2741911494446,
     "releaseSession": "미정"
   },
   {
-    "id": "2027-02-11-002380",
-    "title": "주식회사케이씨씨 실적",
-    "company": "주식회사케이씨씨",
-    "ticker": "002380",
+    "id": "2027-02-11-035250",
+    "title": "강원랜드 실적",
+    "company": "강원랜드",
+    "ticker": "035250",
     "start": "2027-02-11",
     "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-002380/",
+    "url": "https://kr.tradingview.com/symbols/KRX-035250/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2630072005987,
+    "marketCap": 2713492980652,
     "releaseSession": "미정"
   },
   {
@@ -2102,7 +2102,46 @@
     "url": "https://kr.tradingview.com/symbols/KRX-383220/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2322615502167,
+    "marketCap": 2446638660049,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-11-282330",
+    "title": "BGF리테일 실적",
+    "company": "BGF리테일",
+    "ticker": "282330",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-282330/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 2335582011414,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-11-002790",
+    "title": "아모레퍼시픽홀딩스 실적",
+    "company": "아모레퍼시픽홀딩스",
+    "ticker": "002790",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-002790/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 2311799516020,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-11-002795",
+    "title": "아모레퍼시픽홀딩스1우선주 실적",
+    "company": "아모레퍼시픽홀딩스1우선주",
+    "ticker": "002795",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-002795/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 2311799516020,
     "releaseSession": "미정"
   },
   {
@@ -2119,45 +2158,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-02-11-282330",
-    "title": "BGF리테일 실적",
-    "company": "BGF리테일",
-    "ticker": "282330",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-282330/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 2273391957855,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-11-002790",
-    "title": "아모레퍼시픽홀딩스 실적",
-    "company": "아모레퍼시픽홀딩스",
-    "ticker": "002790",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-002790/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 2251118003516,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-11-002795",
-    "title": "아모레퍼시픽홀딩스1우선주 실적",
-    "company": "아모레퍼시픽홀딩스1우선주",
-    "ticker": "002795",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-002795/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 2251118003516,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-02-11-450080",
     "title": "에코프로머티 실적",
     "company": "에코프로머티",
@@ -2167,7 +2167,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-450080/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2089009037018,
+    "marketCap": 2011113784790,
     "releaseSession": "미정"
   },
   {
@@ -2180,7 +2180,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-204320/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1735411136627,
+    "marketCap": 1761207788658,
     "releaseSession": "미정"
   },
   {
@@ -2193,7 +2193,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-069960/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1671011271858,
+    "marketCap": 1724450746727,
     "releaseSession": "미정"
   },
   {
@@ -2206,20 +2206,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000120/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1426056977272,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-11-140860",
-    "title": "파크시스템스 실적",
-    "company": "파크시스템스",
-    "ticker": "140860",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-140860/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 1300289816666,
+    "marketCap": 1479908079910,
     "releaseSession": "미정"
   },
   {
@@ -2232,7 +2219,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-293490/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1257988147888,
+    "marketCap": 1299285738602,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-11-140860",
+    "title": "파크시스템스 실적",
+    "company": "파크시스템스",
+    "ticker": "140860",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-140860/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 1291941246414,
     "releaseSession": "미정"
   },
   {
@@ -2245,7 +2245,33 @@
     "url": "https://kr.tradingview.com/symbols/KRX-035760/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1103626028442,
+    "marketCap": 1057987358093,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-11-000210",
+    "title": "DL 실적",
+    "company": "DL",
+    "ticker": "000210",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-000210/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 1008981177998,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-11-000215",
+    "title": "DL1우선주 실적",
+    "company": "DL1우선주",
+    "ticker": "000215",
+    "start": "2027-02-11",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-000215/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 1008981177998,
     "releaseSession": "미정"
   },
   {
@@ -2262,32 +2288,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-02-11-000210",
-    "title": "DL 실적",
-    "company": "DL",
-    "ticker": "000210",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-000210/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 866724418068,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-11-000215",
-    "title": "DL1우선주 실적",
-    "company": "DL1우선주",
-    "ticker": "000215",
-    "start": "2027-02-11",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-000215/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 866724418068,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-02-11-002350",
     "title": "넥센타이어 실적",
     "company": "넥센타이어",
@@ -2297,7 +2297,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-002350/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 520369929276,
+    "marketCap": 537205212250,
     "releaseSession": "미정"
   },
   {
@@ -2310,7 +2310,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-002355/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 520369929276,
+    "marketCap": 537205212250,
     "releaseSession": "미정"
   },
   {
@@ -2323,7 +2323,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-011930/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 205293687782,
+    "marketCap": 200967920876,
     "releaseSession": "미정"
   },
   {
@@ -2336,7 +2336,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-119610/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 137229107304,
+    "marketCap": 138731224194,
     "releaseSession": "미정"
   },
   {
@@ -2349,7 +2349,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-037560/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 104863060486,
+    "marketCap": 104708166748,
     "releaseSession": "미정"
   },
   {
@@ -2362,7 +2362,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-014790/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 91049934483,
+    "marketCap": 92753571510,
     "releaseSession": "미정"
   },
   {
@@ -2375,7 +2375,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-079550/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 9874052627563,
+    "marketCap": 9491760766983,
     "releaseSession": "미정"
   },
   {
@@ -2388,7 +2388,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-100090/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 604788301697,
+    "marketCap": 606037864304,
     "releaseSession": "미정"
   },
   {
@@ -2401,7 +2401,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-046890/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 462326988220,
+    "marketCap": 458944107819,
     "releaseSession": "미정"
   },
   {
@@ -2440,7 +2440,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-336680/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 92774971046,
+    "marketCap": 94145065556,
     "releaseSession": "미정"
   },
   {
@@ -2453,7 +2453,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-278470/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 11512233009338,
+    "marketCap": 11362480384827,
     "releaseSession": "미정"
   },
   {
@@ -2466,7 +2466,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-097950/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2903882741976,
+    "marketCap": 2966370692587,
     "releaseSession": "미정"
   },
   {
@@ -2479,7 +2479,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-097955/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2903882741976,
+    "marketCap": 2966370692587,
     "releaseSession": "미정"
   },
   {
@@ -2492,7 +2492,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-237690/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1640903779221,
+    "marketCap": 1695183039093,
     "releaseSession": "미정"
   },
   {
@@ -2509,19 +2509,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-02-15-000640",
-    "title": "동아쏘시오홀딩스 실적",
-    "company": "동아쏘시오홀딩스",
-    "ticker": "000640",
-    "start": "2027-02-15",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-000640/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 670068031788,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-02-15-089590",
     "title": "제주항공 실적",
     "company": "제주항공",
@@ -2531,7 +2518,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-089590/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 668740179443,
+    "marketCap": 760591240234,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-15-000640",
+    "title": "동아쏘시오홀딩스 실적",
+    "company": "동아쏘시오홀딩스",
+    "ticker": "000640",
+    "start": "2027-02-15",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-000640/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 678692669821,
     "releaseSession": "미정"
   },
   {
@@ -2557,7 +2557,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-443250/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 54481479263,
+    "marketCap": 55238166475,
     "releaseSession": "미정"
   },
   {
@@ -2570,7 +2570,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-189690/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 41478061152,
+    "marketCap": 42005436373,
     "releaseSession": "미정"
   },
   {
@@ -2583,7 +2583,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-036570/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3533474387360,
+    "marketCap": 3612987257767,
     "releaseSession": "미정"
   },
   {
@@ -2596,7 +2596,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-041510/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2136074535941,
+    "marketCap": 2074258874130,
     "releaseSession": "미정"
   },
   {
@@ -2609,7 +2609,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-263750/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1878484047699,
+    "marketCap": 1905491006851,
     "releaseSession": "미정"
   },
   {
@@ -2622,7 +2622,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-051600/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1563750000000,
+    "marketCap": 1599750000000,
     "releaseSession": "미정"
   },
   {
@@ -2635,7 +2635,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-195940/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1113364724350,
+    "marketCap": 1141694615555,
     "releaseSession": "미정"
   },
   {
@@ -2648,7 +2648,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-001740/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1080432369843,
+    "marketCap": 1117287333984,
     "releaseSession": "미정"
   },
   {
@@ -2661,7 +2661,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009450/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 923542316723,
+    "marketCap": 949557593250,
     "releaseSession": "미정"
   },
   {
@@ -2700,7 +2700,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-016380/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 410009477997,
+    "marketCap": 423509790077,
     "releaseSession": "미정"
   },
   {
@@ -2713,7 +2713,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-027410/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 341201740532,
+    "marketCap": 368957281837,
     "releaseSession": "미정"
   },
   {
@@ -2726,7 +2726,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-123890/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 252998965530,
+    "marketCap": 254810413971,
     "releaseSession": "미정"
   },
   {
@@ -2752,7 +2752,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-078930/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 7520727106726,
+    "marketCap": 8360156651890,
     "releaseSession": "미정"
   },
   {
@@ -2765,7 +2765,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-078935/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 7520727106726,
+    "marketCap": 8360156651890,
     "releaseSession": "미정"
   },
   {
@@ -2778,7 +2778,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-021240/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 6919640698242,
+    "marketCap": 7121116180420,
     "releaseSession": "미정"
   },
   {
@@ -2791,7 +2791,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000100/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5279427617073,
+    "marketCap": 5292915272713,
     "releaseSession": "미정"
   },
   {
@@ -2804,7 +2804,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000105/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5279427617073,
+    "marketCap": 5292915272713,
     "releaseSession": "미정"
   },
   {
@@ -2830,7 +2830,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-145020/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2080609648514,
+    "marketCap": 2115946817017,
     "releaseSession": "미정"
   },
   {
@@ -2843,7 +2843,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-336260/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1998520404205,
+    "marketCap": 1955709423141,
     "releaseSession": "미정"
   },
   {
@@ -2869,7 +2869,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-139480/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1711593773079,
+    "marketCap": 1792848607635,
     "releaseSession": "미정"
   },
   {
@@ -2882,7 +2882,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-006040/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1412449340820,
+    "marketCap": 1505141328812,
     "releaseSession": "미정"
   },
   {
@@ -2895,7 +2895,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-192080/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1075239491271,
+    "marketCap": 1106633345032,
     "releaseSession": "미정"
   },
   {
@@ -2908,7 +2908,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-071320/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 749144732571,
+    "marketCap": 764197099686,
     "releaseSession": "미정"
   },
   {
@@ -2921,7 +2921,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-052400/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 508534692192,
+    "marketCap": 580427330589,
     "releaseSession": "미정"
   },
   {
@@ -2947,7 +2947,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-484870/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 350685890255,
+    "marketCap": 340250444813,
     "releaseSession": "미정"
   },
   {
@@ -2986,7 +2986,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-095720/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 61618779121,
+    "marketCap": 64156975983,
     "releaseSession": "미정"
   },
   {
@@ -2999,7 +2999,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-035720/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 13414771289062,
+    "marketCap": 13590991601562,
     "releaseSession": "장전"
   },
   {
@@ -3012,7 +3012,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-016360/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 7018980239868,
+    "marketCap": 7099350242615,
     "releaseSession": "미정"
   },
   {
@@ -3025,7 +3025,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009830/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5241174879484,
+    "marketCap": 5028850169528,
     "releaseSession": "미정"
   },
   {
@@ -3038,7 +3038,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-009835/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5241174879484,
+    "marketCap": 5028850169528,
     "releaseSession": "미정"
   },
   {
@@ -3051,7 +3051,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-181710/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1960184127045,
+    "marketCap": 1923199520874,
     "releaseSession": "미정"
   },
   {
@@ -3064,7 +3064,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-214150/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1454126930237,
+    "marketCap": 1470502233505,
     "releaseSession": "미정"
   },
   {
@@ -3077,7 +3077,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-096530/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1150503404617,
+    "marketCap": 1223406590652,
     "releaseSession": "미정"
   },
   {
@@ -3090,7 +3090,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-093320/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 839191187382,
+    "marketCap": 842093289471,
     "releaseSession": "미정"
   },
   {
@@ -3103,7 +3103,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-056190/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 766292342377,
+    "marketCap": 774822498322,
     "releaseSession": "미정"
   },
   {
@@ -3116,7 +3116,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-067160/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 348812849903,
+    "marketCap": 349330376387,
     "releaseSession": "미정"
   },
   {
@@ -3129,7 +3129,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-092190/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 311168329468,
+    "marketCap": 306645533981,
     "releaseSession": "미정"
   },
   {
@@ -3142,7 +3142,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-352480/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 283832400370,
+    "marketCap": 292000239229,
     "releaseSession": "미정"
   },
   {
@@ -3155,7 +3155,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-243070/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 176757273073,
+    "marketCap": 182932708454,
     "releaseSession": "미정"
   },
   {
@@ -3168,7 +3168,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-063080/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 63331828747,
+    "marketCap": 63397662249,
     "releaseSession": "미정"
   },
   {
@@ -3181,7 +3181,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-036420/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 28255639858,
+    "marketCap": 28083698845,
     "releaseSession": "미정"
   },
   {
@@ -3194,7 +3194,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-012450/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 37094575923920,
+    "marketCap": 36477190471649,
     "releaseSession": "미정"
   },
   {
@@ -3207,7 +3207,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-015760/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 16370083282471,
+    "marketCap": 16594770700073,
     "releaseSession": "미정"
   },
   {
@@ -3220,7 +3220,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-001450/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2643753854370,
+    "marketCap": 2855402688217,
     "releaseSession": "미정"
   },
   {
@@ -3233,7 +3233,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-483650/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1703936636066,
+    "marketCap": 1670083590317,
     "releaseSession": "미정"
   },
   {
@@ -3246,7 +3246,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-241710/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1274124036407,
+    "marketCap": 1258104035950,
     "releaseSession": "미정"
   },
   {
@@ -3259,7 +3259,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-206640/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 203239371967,
+    "marketCap": 218397558689,
     "releaseSession": "미정"
   },
   {
@@ -3272,7 +3272,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-032830/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 48664766281128,
+    "marketCap": 48574978889465,
     "releaseSession": "미정"
   },
   {
@@ -3298,7 +3298,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000810/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 21703875645041,
+    "marketCap": 21900613389969,
     "releaseSession": "미정"
   },
   {
@@ -3311,7 +3311,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000815/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 21703875645041,
+    "marketCap": 21900613389969,
     "releaseSession": "미정"
   },
   {
@@ -3324,7 +3324,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-267260/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 19004146911621,
+    "marketCap": 20011942581177,
     "releaseSession": "미정"
   },
   {
@@ -3337,20 +3337,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005830/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 9005357793808,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-02-24-085620",
-    "title": "미래에셋생명보험 실적",
-    "company": "미래에셋생명보험",
-    "ticker": "085620",
-    "start": "2027-02-24",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-085620/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 3107376968384,
+    "marketCap": 9377615745163,
     "releaseSession": "미정"
   },
   {
@@ -3363,7 +3350,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-088350/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 2870310788574,
+    "marketCap": 2915394204102,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-24-085620",
+    "title": "미래에셋생명보험 실적",
+    "company": "미래에셋생명보험",
+    "ticker": "085620",
+    "start": "2027-02-24",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-085620/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 2820140441895,
     "releaseSession": "미정"
   },
   {
@@ -3389,7 +3389,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-138040/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 21422462648010,
+    "marketCap": 20760577969360,
     "releaseSession": "미정"
   },
   {
@@ -3402,7 +3402,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-003570/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 761248490334,
+    "marketCap": 806101101875,
     "releaseSession": "미정"
   },
   {
@@ -3415,7 +3415,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-041830/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 556576441669,
+    "marketCap": 554747603416,
     "releaseSession": "미정"
   },
   {
@@ -3432,19 +3432,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-02-25-100840",
-    "title": "SNT에너지 실적",
-    "company": "SNT에너지",
-    "ticker": "100840",
-    "start": "2027-02-25",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-100840/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 476514836693,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-02-25-036530",
     "title": "SNT홀딩스 실적",
     "company": "SNT홀딩스",
@@ -3454,7 +3441,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-036530/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 462035197449,
+    "marketCap": 490749249268,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-02-25-100840",
+    "title": "SNT에너지 실적",
+    "company": "SNT에너지",
+    "ticker": "100840",
+    "start": "2027-02-25",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-100840/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 486712625027,
     "releaseSession": "미정"
   },
   {
@@ -3467,7 +3467,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-194370/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 331371375961,
+    "marketCap": 334563219337,
     "releaseSession": "미정"
   },
   {
@@ -3480,7 +3480,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-161890/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3259860972977,
+    "marketCap": 3217371836472,
     "releaseSession": "미정"
   },
   {
@@ -3493,7 +3493,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-120110/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1108319883227,
+    "marketCap": 1138007538378,
     "releaseSession": "미정"
   },
   {
@@ -3506,7 +3506,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-120115/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1108319883227,
+    "marketCap": 1138007538378,
     "releaseSession": "미정"
   },
   {
@@ -3519,7 +3519,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-377740/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 428176767349,
+    "marketCap": 439258989563,
     "releaseSession": "미정"
   },
   {
@@ -3532,7 +3532,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-068270/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 48157592437744,
+    "marketCap": 48047139244080,
     "releaseSession": "미정"
   },
   {
@@ -3545,7 +3545,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000880/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 3939015598297,
+    "marketCap": 4287558796692,
     "releaseSession": "미정"
   },
   {
@@ -3558,7 +3558,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-005290/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1799245352173,
+    "marketCap": 1804342364502,
     "releaseSession": "미정"
   },
   {
@@ -3571,7 +3571,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-023160/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 547454815006,
+    "marketCap": 574765486050,
     "releaseSession": "미정"
   },
   {
@@ -3584,7 +3584,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-104830/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 430563193226,
+    "marketCap": 413542393494,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-03-215200",
+    "title": "메가스터디교육 실적",
+    "company": "메가스터디교육",
+    "ticker": "215200",
+    "start": "2027-03-03",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-215200/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 413403687477,
     "releaseSession": "미정"
   },
   {
@@ -3601,19 +3614,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-03-03-215200",
-    "title": "메가스터디교육 실적",
-    "company": "메가스터디교육",
-    "ticker": "215200",
-    "start": "2027-03-03",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-215200/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 402712212801,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-03-03-145720",
     "title": "덴티움 실적",
     "company": "덴티움",
@@ -3623,7 +3623,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-145720/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 369533724070,
+    "marketCap": 352285942316,
     "releaseSession": "미정"
   },
   {
@@ -3636,20 +3636,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-484120/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 176524072552,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-03-03-394420",
-    "title": "RecensMedical, Inc. 실적",
-    "company": "RecensMedical, Inc.",
-    "ticker": "394420",
-    "start": "2027-03-03",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-394420/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 42898835850,
+    "marketCap": 176414498329,
     "releaseSession": "미정"
   },
   {
@@ -3662,7 +3649,20 @@
     "url": "https://kr.tradingview.com/symbols/KRX-487400/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 41453960953,
+    "marketCap": 41710482988,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-03-394420",
+    "title": "RecensMedical, Inc. 실적",
+    "company": "RecensMedical, Inc.",
+    "ticker": "394420",
+    "start": "2027-03-03",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-394420/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 41248880625,
     "releaseSession": "미정"
   },
   {
@@ -3675,7 +3675,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-004430/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 236400000000,
+    "marketCap": 243840000000,
     "releaseSession": "미정"
   },
   {
@@ -3688,7 +3688,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-214420/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 109115601053,
+    "marketCap": 107561928749,
     "releaseSession": "미정"
   },
   {
@@ -3701,7 +3701,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-055490/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 86159694672,
+    "marketCap": 84963032246,
     "releaseSession": "미정"
   },
   {
@@ -3714,7 +3714,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-100590/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 78474022989,
+    "marketCap": 80527868738,
     "releaseSession": "미정"
   },
   {
@@ -3727,7 +3727,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-172670/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 66619114990,
+    "marketCap": 67859364470,
     "releaseSession": "미정"
   }
 ]
