@@ -2,13 +2,13 @@
   "version": "v6-tradingview-korea-next-earnings",
   "ok": true,
   "used_cache": false,
-  "updated_at": "2026-12-26T11:21:15+09:00",
+  "updated_at": "2026-12-27T10:32:36+09:00",
   "timezone": "Asia/Seoul",
   "source": "TradingView Korea Scanner",
   "source_url": "https://scanner.tradingview.com/korea/scan",
   "range": {
-    "from": "2026-12-26",
-    "to": "2027-03-26"
+    "from": "2026-12-27",
+    "to": "2027-03-27"
   },
   "event_count": 961,
   "api_total_count": 971,
