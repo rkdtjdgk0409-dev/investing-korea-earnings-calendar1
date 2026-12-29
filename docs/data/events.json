@@ -490,7 +490,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-086280/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 17625000000000,
+    "marketCap": 16762500000000,
     "releaseSession": "미정"
   },
   {
@@ -2232,7 +2232,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000210/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1039884066260,
+    "marketCap": 1013299638963,
     "releaseSession": "미정"
   },
   {
@@ -2245,7 +2245,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000215/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 1039884066260,
+    "marketCap": 1013299638963,
     "releaseSession": "미정"
   },
   {
@@ -2791,7 +2791,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000100/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5050137471199,
+    "marketCap": 5097344265938,
     "releaseSession": "미정"
   },
   {
@@ -2804,7 +2804,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-000105/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 5050137471199,
+    "marketCap": 5097344265938,
     "releaseSession": "미정"
   },
   {
@@ -5408,19 +5408,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-03-18-001530",
-    "title": "DI동일 실적",
-    "company": "DI동일",
-    "ticker": "001530",
-    "start": "2027-03-18",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-001530/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 543567180634,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-03-18-004690",
     "title": "삼천리 실적",
     "company": "삼천리",
@@ -5431,6 +5418,19 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 521821382618,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-18-001530",
+    "title": "DI동일 실적",
+    "company": "DI동일",
+    "ticker": "001530",
+    "start": "2027-03-18",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-001530/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 517683063117,
     "releaseSession": "미정"
   },
   {
@@ -7796,7 +7796,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-036810/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 582671013832,
+    "marketCap": 576901995612,
     "releaseSession": "미정"
   },
   {
@@ -8437,19 +8437,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-03-23-282880",
-    "title": "코윈테크 실적",
-    "company": "코윈테크",
-    "ticker": "282880",
-    "start": "2027-03-23",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-282880/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 125146803703,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-03-23-393890",
     "title": "더블유씨피 실적",
     "company": "더블유씨피",
@@ -8473,6 +8460,19 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 122204023132,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-23-282880",
+    "title": "코윈테크 실적",
+    "company": "코윈테크",
+    "ticker": "282880",
+    "start": "2027-03-23",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-282880/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 121501779340,
     "releaseSession": "미정"
   },
   {
@@ -9278,7 +9278,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-093050/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 684090462875,
+    "marketCap": 663890941334,
     "releaseSession": "미정"
   },
   {
@@ -9464,19 +9464,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-03-24-094170",
-    "title": "동운아나텍 실적",
-    "company": "동운아나텍",
-    "ticker": "094170",
-    "start": "2027-03-24",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-094170/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 419657496452,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-03-24-101160",
     "title": "월덱스 실적",
     "company": "월덱스",
@@ -9539,6 +9526,19 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 381783218727,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-24-094170",
+    "title": "동운아나텍 실적",
+    "company": "동운아나텍",
+    "ticker": "094170",
+    "start": "2027-03-24",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-094170/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 381506851340,
     "releaseSession": "미정"
   },
   {
@@ -9633,6 +9633,19 @@
     "releaseSession": "미정"
   },
   {
+    "id": "2027-03-24-441270",
+    "title": "파인엠텍 실적",
+    "company": "파인엠텍",
+    "ticker": "441270",
+    "start": "2027-03-24",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-441270/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 257836033630,
+    "releaseSession": "미정"
+  },
+  {
     "id": "2027-03-24-002710",
     "title": "TCC스틸 실적",
     "company": "TCC스틸",
@@ -9643,19 +9656,6 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 255583549976,
-    "releaseSession": "미정"
-  },
-  {
-    "id": "2027-03-24-441270",
-    "title": "파인엠텍 실적",
-    "company": "파인엠텍",
-    "ticker": "441270",
-    "start": "2027-03-24",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-441270/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 255448662949,
     "releaseSession": "미정"
   },
   {
@@ -10513,7 +10513,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-277810/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 10398323120117,
+    "marketCap": 10456522689819,
     "releaseSession": "미정"
   },
   {
@@ -10959,19 +10959,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-03-25-002240",
-    "title": "고려제강 실적",
-    "company": "고려제강",
-    "ticker": "002240",
-    "start": "2027-03-25",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-002240/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 450091612244,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-03-25-348340",
     "title": "뉴로메카 실적",
     "company": "뉴로메카",
@@ -11047,6 +11034,19 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 419381448898,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-25-002240",
+    "title": "고려제강 실적",
+    "company": "고려제강",
+    "ticker": "002240",
+    "start": "2027-03-25",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-002240/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 405058134527,
     "releaseSession": "미정"
   },
   {
@@ -11596,19 +11596,6 @@
     "releaseSession": "미정"
   },
   {
-    "id": "2027-03-25-272110",
-    "title": "케이엔제이 실적",
-    "company": "케이엔제이",
-    "ticker": "272110",
-    "start": "2027-03-25",
-    "allDay": true,
-    "url": "https://kr.tradingview.com/symbols/KRX-272110/",
-    "country": "한국",
-    "source": "TradingView Korea Scanner",
-    "marketCap": 169987099528,
-    "releaseSession": "미정"
-  },
-  {
     "id": "2027-03-25-104480",
     "title": "티케이케미칼 실적",
     "company": "티케이케미칼",
@@ -11645,6 +11632,19 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 165078783913,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-25-272110",
+    "title": "케이엔제이 실적",
+    "company": "케이엔제이",
+    "ticker": "272110",
+    "start": "2027-03-25",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-272110/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 164516250348,
     "releaseSession": "미정"
   },
   {
@@ -11800,7 +11800,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-060150/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 122934690514,
+    "marketCap": 121432870560,
     "releaseSession": "미정"
   },
   {
@@ -12177,7 +12177,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-111110/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 55267006731,
+    "marketCap": 54183330114,
     "releaseSession": "미정"
   },
   {
@@ -12398,7 +12398,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-304840/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 25888564339,
+    "marketCap": 25400100861,
     "releaseSession": "미정"
   },
   {
@@ -12476,7 +12476,7 @@
     "url": "https://kr.tradingview.com/symbols/KRX-347770/",
     "country": "한국",
     "source": "TradingView Korea Scanner",
-    "marketCap": 16722860298,
+    "marketCap": 17085415535,
     "releaseSession": "미정"
   },
   {
@@ -12490,6 +12490,45 @@
     "country": "한국",
     "source": "TradingView Korea Scanner",
     "marketCap": 480333706856,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-29-491000",
+    "title": "리브스메드 실적",
+    "company": "리브스메드",
+    "ticker": "491000",
+    "start": "2027-03-29",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-491000/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 748818812180,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-29-388210",
+    "title": "씨엠티엑스 실적",
+    "company": "씨엠티엑스",
+    "ticker": "388210",
+    "start": "2027-03-29",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-388210/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 373148894882,
+    "releaseSession": "미정"
+  },
+  {
+    "id": "2027-03-29-413630",
+    "title": "씨피시스템 실적",
+    "company": "씨피시스템",
+    "ticker": "413630",
+    "start": "2027-03-29",
+    "allDay": true,
+    "url": "https://kr.tradingview.com/symbols/KRX-413630/",
+    "country": "한국",
+    "source": "TradingView Korea Scanner",
+    "marketCap": 109127570496,
     "releaseSession": "미정"
   }
 ]
