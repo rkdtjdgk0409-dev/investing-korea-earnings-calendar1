@@ -2,22 +2,22 @@
   "version": "v6-tradingview-korea-next-earnings",
   "ok": true,
   "used_cache": false,
-  "updated_at": "2026-12-30T11:43:25+09:00",
+  "updated_at": "2026-12-31T11:45:37+09:00",
   "timezone": "Asia/Seoul",
   "source": "TradingView Korea Scanner",
   "source_url": "https://scanner.tradingview.com/korea/scan",
   "range": {
-    "from": "2026-12-30",
-    "to": "2027-03-30"
+    "from": "2026-12-31",
+    "to": "2027-03-31"
   },
-  "event_count": 964,
-  "api_total_count": 974,
+  "event_count": 965,
+  "api_total_count": 975,
   "first_event_date": "2027-01-20",
-  "last_event_date": "2027-03-29",
+  "last_event_date": "2027-03-31",
   "events_by_month": {
     "2027-01": 54,
     "2027-02": 213,
-    "2027-03": 697
+    "2027-03": 698
   },
   "message": "한국 상장사 다음 실적 예정일 갱신 완료",
   "error": null
